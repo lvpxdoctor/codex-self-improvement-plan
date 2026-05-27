@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 自我提升计划"
+  short_description: "复盘近期工作历史，提炼流程候选并让用户选择是否沉淀"
+  default_prompt: "Use $codex-self-improvement-plan to review my recent Codex work and help me choose which repeated workflow to package."
